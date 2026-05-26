@@ -1,0 +1,29 @@
+{
+  "name": "llm-guard",
+  "version": "1.0.0",
+  "description": "LLM safety guardrails CLI — injection detection, PII scanning, token anomaly detection. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "llm-guard": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "keywords": [
+    "llm",
+    "guard",
+    "safety",
+    "injection",
+    "pii",
+    "guardrails",
+    "security",
+    "ai",
+    "cli"
+  ],
+  "author": "hijrahassalam",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
